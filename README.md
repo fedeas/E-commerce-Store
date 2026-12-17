@@ -1,6 +1,35 @@
 # E-commerce
 
+![PHP 8.3+](https://img.shields.io/badge/PHP-8.3%2B-777BB4?logo=php&logoColor=white)
+![Laravel 13](https://img.shields.io/badge/Laravel-13-FF2D20?logo=laravel&logoColor=white)
+![Filament 5](https://img.shields.io/badge/Filament-5-FDAE4B)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white)
+![Alpine.js](https://img.shields.io/badge/Alpine.js-8BC0D0?logo=alpinedotjs&logoColor=black)
+
 A bilingual (English / Greek) online store with a custom admin panel, built on Laravel and Filament.
+
+![Category page with product cards, prices and deals](docs/screenshots/category.png)
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/screenshots/product.png" alt="Product page"></td>
+    <td width="50%"><img src="docs/screenshots/home-products.png" alt="Home page product gallery"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Product page</sub></td>
+    <td align="center"><sub>Home page product sections</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/screenshots/home.png" alt="Home page categories"></td>
+    <td width="50%"><img src="docs/screenshots/admin-products.png" alt="Admin product list"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Home page category grid</sub></td>
+    <td align="center"><sub>Admin panel: product catalog</sub></td>
+  </tr>
+</table>
+
+<sub>Screenshots use a small demo catalog with fictional brands and generated product images.</sub>
 
 ## Features
 
@@ -32,8 +61,8 @@ A bilingual (English / Greek) online store with a custom admin panel, built on L
 ## Getting started
 
 ```bash
-git clone <repository-url> e-commerce
-cd e-commerce
+git clone https://github.com/fedeas/E-commerce-Store.git
+cd E-commerce-Store
 composer setup
 composer dev
 ```
