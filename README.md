@@ -29,7 +29,7 @@ A bilingual (English / Greek) online store with a custom admin panel, built on L
   </tr>
 </table>
 
-<sub>Screenshots use a small demo catalog with fictional brands and generated product images.</sub>
+<sub>Screenshots use the demo catalog from `DemoCatalogSeeder` (fictional brands, generated product images).</sub>
 
 ## Features
 
@@ -77,6 +77,16 @@ php artisan user:make-admin you@example.com
 ```
 
 The storefront runs at `http://localhost:8000` and the admin panel at `http://localhost:8000/admin`.
+
+### Demo data
+
+To try the store with sample content, seed the demo catalog: 7 categories, 6 fictional brands and 21 products with prices, images, featured products and two offers.
+
+```bash
+php artisan db:seed --class=DemoCatalogSeeder
+```
+
+It only runs on an empty catalog, so it never touches real products.
 
 ## Configuration
 
